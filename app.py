@@ -16,6 +16,20 @@ def index():
 
     # ... your GET handler or template rendering here ...
 
+@app.route("/bye", methods=["GET"])
+def bye():
+    if request.method == "GET":
+
+        return f"""
+            <h1>bye</h1>
+            <p><a href="/">Go back</a></p>
+        """
+
+    # ... your GET handler or template rendering here ...
+
+    return '''
+
+
     return '''
         <h1>Welcome!</h1>
         <form method="POST">
